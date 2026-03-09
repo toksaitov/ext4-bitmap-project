@@ -1,0 +1,24 @@
+# Compiled Objects
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+
+# Kernel Source Trees
+linux*/
+
+# trace-cmd output
+*.dat
+
+# OS Junk
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
